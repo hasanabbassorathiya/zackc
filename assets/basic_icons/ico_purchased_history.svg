@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <clipPath id="clip-Purchased_History">
+      <rect width="40" height="40"/>
+    </clipPath>
+  </defs>
+  <g id="Purchased_History" data-name="Purchased History" clip-path="url(#clip-Purchased_History)">
+    <g id="Group_13030" data-name="Group 13030" transform="translate(6.733 1.427)">
+      <path id="Path_35875" data-name="Path 35875" d="M5.567,289.063a3.98,3.98,0,0,0-3.98,3.98V322.23a3.98,3.98,0,0,0,3.98,3.98H24.141a3.98,3.98,0,0,0,3.98-3.98V293.043a3.98,3.98,0,0,0-3.98-3.98Zm17.21,3.278a.661.661,0,0,1,.4.1,5.97,5.97,0,1,1-7.849,1.3l-.982-1.047,2.98.192v2.987l-1.08-1.153a4.643,4.643,0,1,0,6.221-1.161.663.663,0,0,1,.311-1.22Zm-3.324,1.127c.022,0,.045,0,.067,0a.663.663,0,0,1,.64.661v3.558h1.993a.663.663,0,1,1,0,1.327H20.161a1.327,1.327,0,0,1-1.327-1.327v-3.558a.663.663,0,0,1,.619-.661ZM5.567,295.692h5.307v1.327H5.567Zm0,5.307h7.96v1.327H5.567Zm0,5.307h7.96v1.327H5.567Zm0,5.307h7.96v1.327H5.567Zm0,5.307h7.96v1.327H5.567Z" transform="translate(-1.587 -289.063)" fill="#0b0e11"/>
+    </g>
+  </g>
+</svg>

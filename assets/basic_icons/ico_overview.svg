@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <clipPath id="clip-Overview">
+      <rect width="40" height="40"/>
+    </clipPath>
+  </defs>
+  <g id="Overview" clip-path="url(#clip-Overview)">
+    <g id="noun-view-6023960" transform="translate(0 1.481)">
+      <path id="Path_35884" data-name="Path 35884" d="M40.278,3.5H4.722A2.3,2.3,0,0,0,2.5,5.857v26.7a2.3,2.3,0,0,0,2.222,2.357H40.278A2.3,2.3,0,0,0,42.5,32.562V5.857A2.3,2.3,0,0,0,40.278,3.5ZM37.219,19.586c-.21.382-5.252,9.351-14.719,9.351S7.99,19.968,7.781,19.586a.792.792,0,0,1,0-.754c.209-.38,5.25-9.349,14.719-9.349s14.51,8.969,14.719,9.351A.789.789,0,0,1,37.219,19.586Z" transform="translate(-2.5 -3.5)" fill="#0b0e11"/>
+      <path id="Path_35885" data-name="Path 35885" d="M36.279,28.991c.456,0,.826-.251.826-.561s-.37-.561-.826-.561H30.793L29.564,24.5H14.374l-1.228,3.373H7.659c-.456,0-.826.251-.826.561s.37.561.826.561Z" transform="translate(-1.969 8.046)" fill="#0b0e11"/>
+      <ellipse id="Ellipse_2358" data-name="Ellipse 2358" cx="4.811" cy="4.811" rx="4.811" ry="4.811" transform="translate(15.189 9.532)" fill="#0b0e11"/>
+    </g>
+  </g>
+</svg>

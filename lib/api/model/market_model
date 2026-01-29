@@ -1,0 +1,27 @@
+class LiveMarketPrice {
+  String pairone;
+  String pairtwo;
+  int price;
+  int volume;
+  String exchange;
+
+  LiveMarketPrice({this.pairone, this.pairtwo, this.price, this.volume, this.exchange});
+
+  LiveMarketPrice.fromJson(Map<String, dynamic> json) {
+    pairone = json['pairone'];
+    pairtwo = json['pairtwo'];
+    price = json['price'];
+    volume = json['volume'];
+    exchange = json['exchange'];
+  }
+
+  Map<String, dynamic> toJson() {
+    final Map<String, dynamic> data = new Map<String, dynamic>();
+    data['pairone'] = this.pairone;
+    data['pairtwo'] = this.pairtwo;
+    data['price'] = this.price;
+    data['volume'] = this.volume;
+    data['exchange'] = this.exchange;
+    return data;
+  }
+}

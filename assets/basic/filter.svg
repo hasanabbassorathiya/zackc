@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="38" height="38" viewBox="0 0 38 38">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_15547" data-name="Rectangle 15547" width="16" height="16" transform="translate(381 75)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="filter-history" transform="translate(-370 -64)">
+    <g id="Rectangle_15450" data-name="Rectangle 15450" transform="translate(370 64)" fill="#0b0e11" stroke="#181a20" stroke-width="1">
+      <rect width="38" height="38" rx="19" stroke="none"/>
+      <rect x="0.5" y="0.5" width="37" height="37" rx="18.5" fill="none"/>
+    </g>
+    <g id="Mask_Group_251" data-name="Mask Group 251" clip-path="url(#clip-path)">
+      <path id="Filter_3" data-name="Filter 3" d="M20.954,7.607a1.734,1.734,0,0,0-1.565-.974H10.015A1.756,1.756,0,0,0,8.581,9.37l3.866,5.585v6.518a1.171,1.171,0,0,0,1.6,1.08l1.744-.7h0a1.158,1.158,0,0,0,.731-1.08v-5.8l4.254-5.53h0a1.733,1.733,0,0,0,.182-1.834ZM10.015,7.8h9.374a.584.584,0,0,1,.46.936l-.175.227H9.71l-.174-.251a.584.584,0,0,1,.478-.912Zm5.58,6.468h0a1.17,1.17,0,0,0-.24.708v5.8l-1.744.7V14.955a1.159,1.159,0,0,0-.207-.662l-2.888-4.172H18.78Z" transform="translate(374.292 68.367)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

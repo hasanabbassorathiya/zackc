@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18">
+  <g id="tick" transform="translate(-40 -374)">
+    <g id="Rectangle_15807" data-name="Rectangle 15807" transform="translate(40 374)" fill="#fff" stroke="#707070" stroke-width="1" opacity="0">
+      <rect width="18" height="18" stroke="none"/>
+      <rect x="0.5" y="0.5" width="17" height="17" fill="none"/>
+    </g>
+    <g id="SvgjsG1014" transform="translate(40 374)">
+      <g id="Group_12910" data-name="Group 12910" transform="translate(0 0)">
+        <circle id="Ellipse_2307" data-name="Ellipse 2307" cx="9" cy="9" r="9" transform="translate(0 0)" fill="#36c27f"/>
+        <path id="Path_34774" data-name="Path 34774" d="M4.463,6.978l5.978-4.747A.938.938,0,0,1,11.606,3.7l-6.79,5.39-.066.053a.938.938,0,0,1-.084.053l-.037.024a.936.936,0,0,1-1.242-.367l-.105-.177h0L1.538,5.647a.934.934,0,1,1,1.619-.931L4.465,6.978Z" transform="translate(2.314 3.324)" fill="#181a20" fill-rule="evenodd"/>
+      </g>
+    </g>
+  </g>
+</svg>

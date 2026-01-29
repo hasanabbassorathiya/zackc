@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368" height="208" viewBox="0 0 368 208">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.028" cy="0.043" r="0.387" gradientTransform="matrix(0.998, -0.067, 0.113, 1.677, -0.005, -0.028)" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fcd535"/>
+      <stop offset="0" stop-color="#abb0bc"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="Group_12960" data-name="Group 12960" transform="translate(-2081 109)">
+    <rect id="Rectangle_1585" data-name="Rectangle 1585" width="368" height="208" rx="40" transform="translate(2081 -109)" fill="#f2f2f4"/>
+    <path id="Rectangle_15502" data-name="Rectangle 15502" d="M40,2A37.967,37.967,0,0,0,2,40V168a37.967,37.967,0,0,0,38,38H328a37.967,37.967,0,0,0,38-38V40A37.967,37.967,0,0,0,328,2H40m0-2H328a40,40,0,0,1,40,40V168a40,40,0,0,1-40,40H40A40,40,0,0,1,0,168V40A40,40,0,0,1,40,0Z" transform="translate(2081 -109)" fill="url(#radial-gradient)"/>
+    <path id="Rectangle_15502-2" data-name="Rectangle 15502" d="M40,2A37.967,37.967,0,0,0,2,40V168a37.967,37.967,0,0,0,38,38H328a37.967,37.967,0,0,0,38-38V40A37.967,37.967,0,0,0,328,2H40m0-2H328a40,40,0,0,1,40,40V168a40,40,0,0,1-40,40H40A40,40,0,0,1,0,168V40A40,40,0,0,1,40,0Z" transform="translate(2449 99) rotate(180)" fill="url(#radial-gradient)"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g id="device-management" transform="translate(-3535 1332)">
+    <rect id="Rectangle_1588" data-name="Rectangle 1588" width="32" height="32" rx="10" transform="translate(3535 -1332)" fill="#f2f2f4"/>
+    <g id="Group_12479" data-name="Group 12479" transform="translate(3535 -1332.43)">
+      <rect id="Rectangle_15254" data-name="Rectangle 15254" width="16" height="16" transform="translate(8 8.43)" fill="#0b0e11" opacity="0"/>
+      <g id="device" transform="translate(6.076 8.075)">
+        <path id="Path_34721" data-name="Path 34721" d="M14.845,6.739,13.9,6.547a5.061,5.061,0,0,0-.259-.621l.528-.8a.32.32,0,0,0-.038-.4L12.486,3.075a.32.32,0,0,0-.4-.038l-.8.528a5.43,5.43,0,0,0-.624-.256l-.189-.941a.319.319,0,0,0-.314-.256h-.2V5.818a2.587,2.587,0,0,1,0,4.8V14.33h.2a.319.319,0,0,0,.314-.256l.189-.941a5.8,5.8,0,0,0,.627-.262l.8.528a.32.32,0,0,0,.4-.038l1.645-1.645a.32.32,0,0,0,.038-.4l-.528-.8a5.138,5.138,0,0,0,.259-.624l.944-.189a.319.319,0,0,0,.256-.314V7.053a.319.319,0,0,0-.256-.314Z" transform="translate(2.823 0.618)" fill="#0b0e11"/>
+        <path id="Path_34722" data-name="Path 34722" d="M10.935.355H3.121a1.208,1.208,0,0,0-1.2,1.2v13.6a1.2,1.2,0,0,0,1.2,1.2h7.814a1.2,1.2,0,0,0,1.2-1.2V1.555a1.2,1.2,0,0,0-1.2-1.2Zm-5.2,1.284H8.322a.32.32,0,1,1,0,.64H5.735a.32.32,0,0,1,0-.64ZM8.322,15.075H5.736a.32.32,0,0,1,0-.64H8.322a.32.32,0,0,1,0,.64ZM11.5,13.152H2.564V3.562H11.5Z" transform="translate(0 0)" fill="#0b0e11"/>
+      </g>
+    </g>
+  </g>
+</svg>

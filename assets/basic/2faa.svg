@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" height="30" viewBox="0 0 30 30">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.274" cy="0.704" r="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.102"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="google-authenticator" transform="translate(-27 -27)">
+    <circle id="Ellipse_1" data-name="Ellipse 1" cx="15" cy="15" r="15" transform="translate(27 27)" fill="#616161"/>
+    <path id="Path_1" data-name="Path 1" d="M42,51.545a9.545,9.545,0,1,1,6.749-16.295l3.857-3.857a15,15,0,1,0,0,21.214l-3.857-3.857A9.528,9.528,0,0,1,42,51.545Z" fill="#9e9e9e"/>
+    <path id="Path_2" data-name="Path 2" d="M887.418,877.873h-4.773a4.773,4.773,0,1,0-8.212,3.307l0,0,5.909,5.909h0a9.548,9.548,0,0,0,7.078-9.221Z" transform="translate(-835.873 -835.873)" fill="#424242"/>
+    <path id="Path_3" data-name="Path 3" d="M1484.632,1268h-5.455a9.55,9.55,0,0,1-7.077,9.221l4.212,4.212A15,15,0,0,0,1484.632,1268Z" transform="translate(-1427.633 -1226)" fill="#616161"/>
+    <path id="Path_4" data-name="Path 4" d="M42,1275.814A15,15,0,0,1,27,1260.9c0,.029,0,.057,0,.086a15,15,0,0,0,30,0c0-.029,0-.057,0-.086a15,15,0,0,1-15,14.914Z" transform="translate(0 -1218.986)" fill="rgba(33,33,33,0.1)"/>
+    <path id="Path_5" data-name="Path 5" d="M1472.2,1277.221l.133.133a9.546,9.546,0,0,0,6.944-9.184V1268a9.549,9.549,0,0,1-7.077,9.221Z" transform="translate(-1427.732 -1226)" fill="rgba(255,255,255,0.05)"/>
+    <g id="Group_797" data-name="Group 797" transform="translate(40.636 40.636)">
+      <path id="Path_6" data-name="Path 6" d="M932.337,918.7H920.063a1.363,1.363,0,0,0,0,2.727h12.272a1.363,1.363,0,0,0,0-2.727Z" transform="translate(-918.7 -918.7)" fill="#9e9e9e"/>
+      <path id="Path_7" data-name="Path 7" d="M932.337,918.7H920.063a1.363,1.363,0,0,0,0,2.727h12.272a1.363,1.363,0,0,0,0-2.727Z" transform="translate(-918.7 -918.7)" fill="#bdbdbd" opacity="0.5"/>
+    </g>
+    <g id="Group_799" data-name="Group 799" transform="translate(27 27)">
+      <g id="Group_798" data-name="Group 798" transform="translate(1.704 1.704)">
+        <circle id="Ellipse_2" data-name="Ellipse 2" cx="1.023" cy="1.023" r="1.023" transform="translate(0 12.273)" fill="#bdbdbd"/>
+        <circle id="Ellipse_3" data-name="Ellipse 3" cx="1.023" cy="1.023" r="1.023" transform="translate(12.273)" fill="#bdbdbd"/>
+        <circle id="Ellipse_4" data-name="Ellipse 4" cx="1.023" cy="1.023" r="1.023" transform="translate(12.273 24.545)" fill="#bdbdbd"/>
+        <circle id="Ellipse_5" data-name="Ellipse 5" cx="1.023" cy="1.023" r="1.023" transform="translate(3.58 3.595)" fill="#bdbdbd"/>
+        <circle id="Ellipse_6" data-name="Ellipse 6" cx="1.023" cy="1.023" r="1.023" transform="translate(3.58 20.966)" fill="#bdbdbd"/>
+      </g>
+      <circle id="Ellipse_7" data-name="Ellipse 7" cx="1.023" cy="1.023" r="1.023" transform="translate(22.67 22.67)" fill="#757575"/>
+      <path id="Path_8" data-name="Path 8" d="M1156.563,1155.37h12.272a1.361,1.361,0,0,1,1.359,1.279c0-.029,0-.057,0-.086a1.363,1.363,0,0,0-1.363-1.363h-12.272a1.363,1.363,0,0,0-1.363,1.363.673.673,0,0,0,0,.086A1.36,1.36,0,0,1,1156.563,1155.37Z" transform="translate(-1141.563 -1141.563)" fill="rgba(255,255,255,0.2)"/>
+      <path id="Path_9" data-name="Path 9" d="M1170.194,1275a1.365,1.365,0,0,1-1.359,1.279h-12.272A1.361,1.361,0,0,1,1155.2,1275a.67.67,0,0,0,0,.085,1.363,1.363,0,0,0,1.363,1.363h12.272a1.363,1.363,0,0,0,1.363-1.363A.693.693,0,0,0,1170.194,1275Z" transform="translate(-1141.563 -1259.915)" fill="rgba(33,33,33,0.2)"/>
+      <path id="Path_10" data-name="Path 10" d="M487.845,391.633a9.519,9.519,0,0,1,6.749,2.8l3.94-3.943-.085-.086-3.856,3.857a9.545,9.545,0,0,0-16.295,6.749c0,.029,0,.057,0,.086a9.544,9.544,0,0,1,9.544-9.459Z" transform="translate(-472.845 -386.008)" fill="rgba(33,33,33,0.1)"/>
+      <circle id="Ellipse_8" data-name="Ellipse 8" cx="15" cy="15" r="15" fill="url(#radial-gradient)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="375px" height="110px" viewBox="0 0 375 110" enable-background="new 0 0 375 110" xml:space="preserve">
+<g id="balance-bg" transform="translate(25.003 -73.709)">
+	
+		<linearGradient id="Path_93_1_" gradientUnits="userSpaceOnUse" x1="-677.5552" y1="-138.2202" x2="-677.5552" y2="-137.2202" gradientTransform="matrix(375 0 0 108 254245.625 15001.5137)">
+		<stop  offset="0" style="stop-color:#EDA55D"/>
+		<stop  offset="1" style="stop-color:#ED845D"/>
+	</linearGradient>
+	<path id="Path_93" fill="url(#Path_93_1_)" d="M-25.11,73.709h375v60.06c0,0-93.809,47.94-187.559,47.94
+		c-93.75,0-187.44-47.94-187.44-47.94L-25.11,73.709L-25.11,73.709z"/>
+	<g id="Group_829" transform="matrix(0.799, 0.602, -0.602, 0.799, -41.935, -338.657)" opacity="0.35">
+		
+			<linearGradient id="Intersection_3_1_" gradientUnits="userSpaceOnUse" x1="58.3167" y1="-152.8168" x2="58.3167" y2="-151.8168" gradientTransform="matrix(322.5076 0 1.525879e-005 248.9423 -18447.8555 38204.125)">
+			<stop  offset="0" style="stop-color:#EDA55D"/>
+			<stop  offset="1" style="stop-color:#E64F56"/>
+		</linearGradient>
+		<path id="Intersection_3" fill="url(#Intersection_3_1_)" d="M274.442,336.207c1.938,0.212,3.877,0.43,5.818,0.65
+			c27.25,3.08,54.329,6.157,77.745-6.47c28.412-15.322,41.081-48.44,54.124-77.968c13.621-30.831,30.248-60.839,53.706-85.044
+			c3.512-3.624,7.124-7.009,10.836-10.158l14.03-10.572c26.12-17.375,56.178-25.537,88.613-28.981l17.38,23.06
+			c0,0-46.069,94.742-120.939,151.164c-74.872,56.419-178.554,74.518-178.554,74.518L274.442,336.207z"/>
+		
+			<linearGradient id="Intersection_2_1_" gradientUnits="userSpaceOnUse" x1="58.2977" y1="-152.8054" x2="58.2977" y2="-151.8054" gradientTransform="matrix(331.0612 -6.103516e-005 -7.629395e-006 242.6752 -18942.1484 37247.3672)">
+			<stop  offset="0" style="stop-color:#E64F56"/>
+			<stop  offset="1" style="stop-color:#EDA55D"/>
+		</linearGradient>
+		<path id="Intersection_2" fill="url(#Intersection_2_1_)" d="M266.495,325.659c5.697-10.931,14.09-20.226,24.385-27.005
+			c56.96-37.688,139.942,5.866,190.126-47.56c11.867-12.633,24.273-27.741,31.911-43.424c16.855-34.601,37.119-65.631,71.711-82.946
+			l12.664,16.8c0,0-46.067,94.745-120.94,151.164c-74.872,56.42-178.549,74.516-178.549,74.516L266.495,325.659z"/>
+		
+			<linearGradient id="Intersection_1_1_" gradientUnits="userSpaceOnUse" x1="58.5756" y1="-152.5858" x2="58.5756" y2="-151.5844" gradientTransform="matrix(264.1946 -6.103516e-005 -2.288818e-005 192.4134 -15090.2021 29565.0176)">
+			<stop  offset="0" style="stop-color:#EDA55D"/>
+			<stop  offset="1" style="stop-color:#E64F56"/>
+		</linearGradient>
+		<path id="Intersection_1" fill="url(#Intersection_1_1_)" d="M333.533,335.7c37.38-32.151,100.755-8.475,131.857-51.286
+			c7.352-10.12,14.87-22.066,18.921-33.99c10.099-29.744,23.738-56.61,53.546-71.535c13.258-6.555,28.115-9.171,42.814-7.538
+			c-19.686,32.568-56.008,84.934-104.32,121.339c-55.301,41.671-126.313,62.437-159.662,70.446
+			C319.302,352.456,325.19,342.861,333.533,335.7z"/>
+	</g>
+</g>
+</svg>

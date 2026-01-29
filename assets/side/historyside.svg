@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g id="history" transform="translate(-3535 1456)">
+    <rect id="Rectangle_1588" data-name="Rectangle 1588" width="32" height="32" rx="10" transform="translate(3535 -1456)" fill="#f2f2f4"/>
+    <g id="Group_12976" data-name="Group 12976">
+      <g id="Rectangle_15254" data-name="Rectangle 15254" transform="translate(3543 -1448)" fill="#0b0e11" stroke="#707070" stroke-width="1" opacity="0">
+        <rect width="16" height="16" stroke="none"/>
+        <rect x="0.5" y="0.5" width="15" height="15" fill="none"/>
+      </g>
+      <path id="History2" d="M19.4,21l-.014-2.214a.533.533,0,0,0-.912-.37,6.928,6.928,0,0,1-11.2-7.828.533.533,0,0,0-.962-.458A7.992,7.992,0,0,0,18.327,19.95S18.334,21,18.334,21A.533.533,0,1,0,19.4,21ZM13.538,7.677a5.848,5.848,0,1,0,5.848,5.848,5.85,5.85,0,0,0-5.848-5.848Zm-5.848-1.6L7.677,8.33a.533.533,0,0,0,.913.376,6.927,6.927,0,0,1,11.214,7.8.533.533,0,0,0,.963.456A7.992,7.992,0,0,0,8.75,7.154l.006-1.072a.533.533,0,0,0-1.066-.006Zm5.315,4.266v3.183a.532.532,0,0,0,.155.376l2.132,2.145a.533.533,0,0,0,.756-.751l-1.976-1.989V10.341a.533.533,0,0,0-1.066,0Z" transform="translate(3537.462 -1453.545)" fill="#0b0e11" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>

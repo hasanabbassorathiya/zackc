@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="clip-Security_1">
+      <rect width="16" height="16"/>
+    </clipPath>
+  </defs>
+  <g id="Security_1" data-name="Security – 1" clip-path="url(#clip-Security_1)">
+    <path id="Union_4" data-name="Union 4" d="M.786,15.185A.807.807,0,0,1,0,14.357V6.879a.807.807,0,0,1,.786-.825H9.78a.807.807,0,0,1,.785.825v7.477a.808.808,0,0,1-.788.828ZM4.325,9.9a1.016,1.016,0,0,0,.44.844.246.246,0,0,1,.1.225L4.713,12.34h1.14L5.7,10.969a.235.235,0,0,1,.1-.225A1.012,1.012,0,0,0,6.239,9.9a.958.958,0,1,0-1.914,0ZM9.087,5.774H8V4.467A2.788,2.788,0,0,0,5.284,1.613,2.788,2.788,0,0,0,2.569,4.467V5.774H2.122v0H1.034V4.465A4.365,4.365,0,0,1,5.284,0a4.365,4.365,0,0,1,4.25,4.467V5.774Z" transform="translate(2.717 0.408)" fill="#abb0bc"/>
+  </g>
+</svg>

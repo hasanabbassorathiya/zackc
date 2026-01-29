@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="200" viewBox="0 0 390 200">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fcd535"/>
+      <stop offset="1" stop-color="#0b0e11"/>
+    </linearGradient>
+  </defs>
+  <path id="Rectangle_15389" data-name="Rectangle 15389" d="M50-1H338c23.815,0,35.769,0,43.385,7.615S389,26.184,389,50v98c0,23.815,0,35.769-7.615,43.385S361.815,199,338,199H50c-23.816,0-35.77,0-43.385-7.615S-1,171.815-1,148V50C-1,26.184-1,14.23,6.615,6.615S26.184-1,50-1ZM338,197c23.264,0,34.941,0,41.971-7.029S387,171.264,387,148V50c0-23.264,0-34.941-7.029-41.971S361.264,1,338,1H50C26.736,1,15.059,1,8.029,8.029S1,26.736,1,50v98c0,23.264,0,34.941,7.029,41.971S26.736,197,50,197Z" transform="translate(1 1)" fill="url(#linear-gradient)"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="23.52" height="25.646" viewBox="0 0 23.52 25.646">
+  <g id="email-authenticator" transform="translate(-12.747)">
+    <path id="Path_12" data-name="Path 12" d="M36.266,9.28V7.523L24.507,0,12.747,7.523V23.964a1.688,1.688,0,0,0,1.683,1.683H34.584a1.688,1.688,0,0,0,1.683-1.683V9.28Z" transform="translate(0)" fill="#7d868c"/>
+    <path id="Path_13" data-name="Path 13" d="M36.176,8.542,24.507,1.077,12.837,8.542A1.666,1.666,0,0,1,12.747,8V7.523L24.507,0l11.76,7.523V8A1.666,1.666,0,0,1,36.176,8.542Z" transform="translate(0)" fill="#005cb9"/>
+    <g id="Group_800" data-name="Group 800" transform="translate(16.879 4.625)">
+      <rect id="Rectangle_7" data-name="Rectangle 7" width="15.255" height="18.273" fill="#fff"/>
+      <path id="Path_14" data-name="Path 14" d="M97.852,89.9h-10.3a.4.4,0,1,1,0-.808h10.3a.4.4,0,0,1,0,.808Z" transform="translate(-85.076 -86.288)" fill="#1e252b"/>
+      <path id="Path_15" data-name="Path 15" d="M99.331,123.52h-10.3a.269.269,0,1,1,0-.538h10.3a.269.269,0,0,1,0,.538Z" transform="translate(-86.555 -117.347)" fill="#333e48"/>
+      <path id="Path_16" data-name="Path 16" d="M99.331,141.269h-10.3a.269.269,0,1,1,0-.538h10.3a.269.269,0,1,1,0,.538Z" transform="translate(-86.555 -133.615)" fill="#333e48"/>
+      <path id="Path_17" data-name="Path 17" d="M105.909,159.018h-8.98a.269.269,0,0,1,0-.538h8.98a.269.269,0,1,1,0,.538Z" transform="translate(-93.792 -149.883)" fill="#333e48"/>
+      <path id="Path_18" data-name="Path 18" d="M99.331,176.767h-10.3a.269.269,0,1,1,0-.538h10.3a.269.269,0,0,1,0,.538Z" transform="translate(-86.555 -166.152)" fill="#333e48"/>
+      <path id="Path_19" data-name="Path 19" d="M107.3,194.516H98.6a.269.269,0,1,1,0-.538h8.7a.269.269,0,1,1,0,.538Z" transform="translate(-95.327 -182.42)" fill="#333e48"/>
+      <path id="Path_20" data-name="Path 20" d="M129.386,212.266h-4.278a.269.269,0,0,1,0-.538h4.278a.269.269,0,1,1,0,.538Z" transform="translate(-119.62 -198.688)" fill="#333e48"/>
+    </g>
+    <path id="Path_21" data-name="Path 21" d="M24.507,149.493l-11.76-7.523v12.12a1.688,1.688,0,0,0,1.683,1.683H34.584a1.688,1.688,0,0,0,1.683-1.683V141.97Z" transform="translate(0 -130.126)" fill="#c3c6c8"/>
+    <path id="Path_22" data-name="Path 22" d="M24.507,191.342l-11.76,7.523v.478a1.688,1.688,0,0,0,1.683,1.683H34.584a1.688,1.688,0,0,0,1.683-1.683v-.478Z" transform="translate(0 -175.379)" fill="#e8e8e8"/>
+  </g>
+</svg>

@@ -1,0 +1,93 @@
+class Live {
+  bool success;
+  bool error;
+  String message;
+  List<Result> result;
+
+  Live({this.success, this.error, this.message, this.result});
+
+  Live.fromJson(Map<String, dynamic> json) {
+    success = json['success'];
+    error = json['error'];
+    message = json['message'];
+    if (json['result'] != null) {
+      result = new List<Result>();
+      json['result'].forEach((v) {
+        result.add(new Result.fromJson(v));
+      });
+    }
+  }
+
+  Map<String, dynamic> toJson() {
+    final Map<String, dynamic> data = new Map<String, dynamic>();
+    data['success'] = this.success;
+    data['error'] = this.error;
+    data['message'] = this.message;
+    if (this.result != null) {
+      data['result'] = this.result.map((v) => v.toJson()).toList();
+    }
+    return data;
+  }
+}
+
+class Result {
+  int pairid;
+  String pairone;
+  String pairtwo;
+  int type;
+  int coinoneCommission;
+  int cointwoCommission;
+  String price;
+  String volume;
+  String exchange;
+  String tradePair;
+  String postPair;
+  String image;
+
+  Result(
+      {this.pairid,
+        this.pairone,
+        this.pairtwo,
+        this.type,
+        this.coinoneCommission,
+        this.cointwoCommission,
+        this.price,
+        this.volume,
+        this.exchange,
+        this.tradePair,
+        this.postPair,
+        this.image});
+
+  Result.fromJson(Map<String, dynamic> json) {
+    pairid = json['pairid'];
+    pairone = json['pairone'];
+    pairtwo = json['pairtwo'];
+    type = json['type'];
+    coinoneCommission = json['coinone_commission'];
+    cointwoCommission = json['cointwo_commission'];
+    price = json['price'];
+    volume = json['volume'];
+    exchange = json['exchange'];
+    tradePair = json['trade_pair'];
+    postPair = json['post_pair'];
+    image = json['image'];
+  }
+
+  Map<String, dynamic> toJson() {
+    final Map<String, dynamic> data = new Map<String, dynamic>();
+    data['pairid'] = this.pairid;
+    data['pairone'] = this.pairone;
+    data['pairtwo'] = this.pairtwo;
+    data['type'] = this.type;
+    data['coinone_commission'] = this.coinoneCommission;
+    data['cointwo_commission'] = this.cointwoCommission;
+    data['price'] = this.price;
+    data['volume'] = this.volume;
+    data['exchange'] = this.exchange;
+    data['trade_pair'] = this.tradePair;
+    data['post_pair'] = this.postPair;
+    data['image'] = this.image;
+    return data;
+  }
+}
+

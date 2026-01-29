@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16.38" height="16.38" viewBox="0 0 16.38 16.38">
+  <g id="copy" transform="translate(-350.979 -21.979)">
+    <rect id="Rectangle_15457" data-name="Rectangle 15457" width="16" height="16" transform="translate(351.169 22.169)" fill="#fff" opacity="0"/>
+    <g id="copy-2" data-name="copy" transform="translate(351.706 22.706)">
+      <path id="Path_34166" data-name="Path 34166" d="M11.9,9.475v3.134c0,2.612-1.045,3.657-3.657,3.657H5.111c-2.612,0-3.657-1.045-3.657-3.657V9.475c0-2.612,1.045-3.657,3.657-3.657H8.246C10.858,5.818,11.9,6.863,11.9,9.475Z" transform="translate(-1.455 -1.34)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.455"/>
+      <path id="Path_34167" data-name="Path 34167" d="M16.266,5.111V8.246c0,2.612-1.045,3.657-3.657,3.657h-.821V9.589c0-2.612-1.045-3.657-3.657-3.657H5.818V5.111c0-2.612,1.045-3.657,3.657-3.657h3.134C15.221,1.455,16.266,2.5,16.266,5.111Z" transform="translate(-1.34 -1.455)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.455"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,188 @@
+name: cryptoandcoapp
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.8+8
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  permission_handler: ^11.3.1
+  flutter_svg: ^2.0.10+1
+  http: ^1.2.1
+  device_info_plus: ^10.1.0
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.3
+  image_downloader_v2: ^0.33.4
+  flutter_native_image_v2: ^1.1.3
+  passcode_screen: ^2.0.1
+  auto_size_text: ^3.0.0
+  url_launcher: ^6.2.6
+  cached_network_image: ^3.3.1
+  async: ^2.11.0
+  responsive_framework: ^1.4.0
+  web_socket_channel: ^2.4.5
+  local_auth: ^2.2.0
+  google_fonts: ^6.2.1
+  video_player: ^2.8.6
+  webview_flutter: ^4.7.0
+  flutter_inappwebview: ^6.0.0
+  provider: ^6.1.2
+  bouncing_widget: ^2.0.0
+  flutter_switch: ^0.3.2
+  image_gallery_saver2: ^2.0.5
+  mobile_scanner: ^5.1.1
+  fl_chart: ^0.68.0
+  share_plus: ^9.0.0
+  firebase_core: ^2.30.1
+  firebase_messaging: ^14.9.1
+  toastification: ^2.0.0
+  flutter_spinkit: ^5.2.1
+  intl_phone_field: ^3.2.0
+  platform: ^3.1.4
+  responsive_sizer: ^3.3.0
+  elegant_notification: ^1.11.0
+  dio: ^5.4.3+1
+  get_storage: ^2.1.1
+  easy_localization: ^3.0.7+1
+  theme_provider: ^0.6.0
+  image_picker: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+dependency_overrides:
+  win32: ^5.5.0
+  flutter_plugin_android_lifecycle: ^2.0.33
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/intro_image/
+    - assets/side_menu_before_login/
+    - assets/basic_icons/
+    - assets/side_menu_before_login/active/
+    - assets/side_menu_before_login/in_active/
+    - assets/fonts/
+    - assets/Loader_Gif/
+    - assets/side_menu_after_login/
+    - assets/locale/localization_en.json
+    - assets/locale/localization_tr.json
+    - assets/basic/splash.png
+    - assets/basic/splashone.png
+    - assets/basic/Logo.png
+    - assets/basic/Logoo.png
+    - assets/basic/logo2.png
+    - assets/basic/logo.svg
+    - assets/basic/logoc.svg
+    - assets/basic/logobig.png
+    - assets/basic/filter.svg
+    - assets/basic/tiny.png
+    - assets/basic/launchpad.svg
+    - assets/basic/logow.svg
+    - assets/basic/cancel.svg
+    - assets/basic/tick.svg
+    - assets/basic/info.svg
+    - assets/basic/warning.svg
+    - assets/basic/check.svg
+    - assets/basic/Loogo.svg
+    - assets/basic/chatse.svg
+    - assets/basic/Logo1.svg
+    - assets/basic/minus.svg
+    - assets/basic/plus.svg
+    - assets/basic/loader.svg
+    - assets/basic/mlist.svg
+    - assets/basic/bgg.svg
+    - assets/basic/email.svg
+    - assets/basic/emaill.svg
+    - assets/basic/2fa.svg
+    - assets/basic/2faa.svg
+    - assets/basic/splash-logo.png
+    - assets/basic/banner.svg
+    - assets/others/email-icon.svg
+    - assets/others/google-auth.svg
+    - assets/others/attach.svg
+    - assets/others/upload.svg
+    - assets/menu/menu.svg
+    - assets/menu/Home.svg
+    - assets/menu/wallet.svg
+    - assets/menu/Market.svg
+    - assets/menu/marketi.svg
+    - assets/menu/Trade.svg
+    - assets/menu/History.svg
+    - assets/menu/wallet.svg
+    - assets/menu/send.svg
+    - assets/menu/minus.svg
+    - assets/menu/copy.svg
+    - assets/menu/receive.svg
+    - assets/menu/profile.svg
+    - assets/menu/user.png
+    - assets/menu/bg.png
+    - assets/menu/faceid.svg
+    - assets/others/add.svg
+    - assets/others/close.svg
+    - assets/others/admin.svg
+    - assets/side/logout.svg
+    - assets/side/support.svg
+    - assets/side/bank.svg
+    - assets/side/settings.svg
+    - assets/side/security.svg
+    - assets/side/buytoken.svg
+    - assets/side/icostage.svg
+    - assets/side/overview.svg
+    - assets/side/purchasedtoken.svg
+    - assets/side/dashboardside.svg
+    - assets/side/historyside.svg
+    - assets/side/news.svg
+    - assets/side/buy-icon.svg
+    - assets/side/kyc-icon.svg
+    - assets/side/delete.svg
+    - assets/others/api-key-pic.png
+    - assets/others/send_bg.png
+    - assets/others/down.svg
+    - assets/others/bcbt.png
+    - assets/others/qr.svg
+    - assets/others/enable.svg
+    - assets/others/i.svg
+    - assets/others/deactivated.svg
+    - assets/others/send_bg.png
+    - assets/menu/dash_menu.svg
+    - assets/side/user.svg
+    - assets/side/dashboard.svg
+    - assets/side/deposit.svg
+    - assets/side/withdraw.svg
+    - assets/side/d.svg
+    - assets/side/ooo.svg
+    - assets/side/device.svg
+    - assets/side/accactivity.svg
+    - assets/side/market.svg
+    - assets/side/marketA.svg
+    - assets/side/trade.svg
+    - assets/side/wallet.svg
+    - assets/side/history.svg
+    - assets/basic/Login_Logo.svg
+    - assets/basic/Login_Logo.png
+    - assets/side/left_arrow.svg
+    - assets/menu/nav_icon.svg
+    - assets/menu/menu.svg
+    - assets/menu/toggle.svg
+    - assets/menu/toggle2.svg
+    - assets/menu/bar.png
+    - assets/basic/back.svg
+    - assets/basic/swap.svg
+
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope-Bold.ttf
+        - asset: assets/fonts/Manrope-ExtraLight.ttf
+        - asset: assets/fonts/Manrope-Regular.ttf

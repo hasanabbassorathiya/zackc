@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <clipPath id="clip-Buy_Token">
+      <rect width="40" height="40"/>
+    </clipPath>
+  </defs>
+  <g id="Buy_Token" data-name="Buy Token" clip-path="url(#clip-Buy_Token)">
+    <g id="noun-token-in-trolley-5987007" transform="translate(0.426 0.424)">
+      <path id="Path_35879" data-name="Path 35879" d="M39.26,6.53,32.145,2.449a3.315,3.315,0,0,0-3.315,0L21.711,6.531A3.449,3.449,0,0,0,20,9.517v3.67h1.4V9.517a2.054,2.054,0,0,1,1-1.771l7.131-4.092a1.989,1.989,0,0,1,1.915,0l7.115,4.088a2.047,2.047,0,0,1,1.013,1.775v3.67h1.4V9.517A3.449,3.449,0,0,0,39.26,6.53Z" transform="translate(-7.416 -2.005)" fill="#0b0e11"/>
+      <path id="Path_35880" data-name="Path 35880" d="M30.82,16.266h5.846l-2.924-4.028Z" transform="translate(-10.672 -5.083)" fill="#0b0e11"/>
+      <path id="Path_35881" data-name="Path 35881" d="M44.244,20.7a1.778,1.778,0,0,0-1.417-.7H13.519l1.525,15.38H39.765a1.776,1.776,0,0,0,1.727-1.339l3.064-11.815A1.759,1.759,0,0,0,44.244,20.7Z" transform="translate(-5.466 -7.417)" fill="#0b0e11"/>
+      <path id="Path_35882" data-name="Path 35882" d="M39.38,14.392v-3.67a.646.646,0,0,0-.314-.559L31.95,6.073a.559.559,0,0,0-.518,0L24.306,10.16a.65.65,0,0,0-.306.559v3.672h3.042l3.705-5.108a1.212,1.212,0,0,1,1.893.009l3.7,5.1Z" transform="translate(-8.62 -3.21)" fill="#0b0e11"/>
+      <ellipse id="Ellipse_2356" data-name="Ellipse 2356" cx="2.097" cy="2.097" rx="2.097" ry="2.097" transform="translate(11.885 34.957)" fill="#0b0e11"/>
+      <ellipse id="Ellipse_2357" data-name="Ellipse 2357" cx="2.097" cy="2.097" rx="2.097" ry="2.097" transform="translate(29.362 34.957)" fill="#0b0e11"/>
+      <path id="Path_35883" data-name="Path 35883" d="M2.784,15.4H5.565a1.4,1.4,0,0,1,1.39,1.251L9,36a3.491,3.491,0,0,0,3.486,3.17H36.954a.7.7,0,0,0,.534-.25.693.693,0,0,0,.154-.573.769.769,0,0,0-.774-.576H12.486a2.079,2.079,0,0,1-2.087-1.9L8.419,15.888A2.091,2.091,0,0,0,6.334,14H2.7a.7.7,0,0,0-.534.25.693.693,0,0,0-.154.573A.769.769,0,0,0,2.784,15.4Z" transform="translate(-1.999 -5.609)" fill="#0b0e11"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g id="delete_account" data-name="delete account" transform="translate(-3535 1002)">
+    <rect id="Rectangle_1592" data-name="Rectangle 1592" width="32" height="32" rx="10" transform="translate(3535 -1002)" fill="#f2f2f4"/>
+    <g id="delete_account_active" data-name="delete account active" transform="translate(6236 -9081)">
+      <path id="Path_34778" data-name="Path 34778" d="M20.733,17a3.671,3.671,0,0,0-2.108.658A3.727,3.727,0,1,0,20.733,17Zm1.508,4.487-.754.754-.754-.754-.754.754-.754-.754.754-.754-.754-.754.754-.754.754.754.754-.754.754.754-.754.754Z" transform="translate(-2701.467 8078.533)" fill="#0b0e11"/>
+      <circle id="Ellipse_2308" data-name="Ellipse 2308" cx="4.267" cy="4.267" r="4.267" transform="translate(-2690.867 8087)" fill="#0b0e11"/>
+      <path id="Path_34779" data-name="Path 34779" d="M8.467,20.633a4.788,4.788,0,0,1,1.21-3.182,5.3,5.3,0,0,1-5.617-.666A6.4,6.4,0,0,0,1,22.233v2.133h9.257A4.791,4.791,0,0,1,8.467,20.633Z" transform="translate(-2694 8078.634)" fill="#0b0e11"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <g id="deactivated" transform="translate(-40 -94)">
+    <circle id="Ellipse_6" data-name="Ellipse 6" cx="20" cy="20" r="20" transform="translate(40 94)" fill="#fff"/>
+    <circle id="Ellipse_7" data-name="Ellipse 7" cx="13" cy="13" r="13" transform="translate(47 101)" fill="#dedede"/>
+    <path id="ic_clear_24px" d="M15,6.007,13.993,5,10,8.993,6.007,5,5,6.007,8.993,10,5,13.993,6.007,15,10,11.007,13.993,15,15,13.993,11.007,10Z" transform="translate(50 104)" fill="#3c3c3c"/>
+  </g>
+</svg>
